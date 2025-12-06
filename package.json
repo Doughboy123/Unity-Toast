@@ -1,0 +1,7 @@
+{
+    "name": "com.clevertap.toastnotification",
+    "version": "1.0.0",
+    "displayName": "Toast Notification",
+    "description": "Simple toast notification for Unity",
+    "unity": "2020.3"
+}
